@@ -1,6 +1,6 @@
 # Limit Order Book Matching Engine (C++20)
 
-![CI](https://github.com/<your-username>/orderbook/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Rikita-Shil/order-book/actions/workflows/ci.yml/badge.svg)
 
 A fast, tested limit order book, the core component of a stock exchange.
 It matches buy and sell orders using **price-time priority**.
